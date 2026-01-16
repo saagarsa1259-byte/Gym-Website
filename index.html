@@ -1,1 +1,304 @@
+<!DOCTYPE html>
+<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone Gym - Your Ultimate Fitness Destination</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: #fff;
+            line-height: 1.6;
+        }
+        a {
+            color: #ff4500;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        h1, h2, h3 {
+            margin-bottom: 20px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #ff4500;
+            color: #fff;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #e03e00;
+        }
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: #fff;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 24px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+        .whatsapp-btn:hover {
+            background-color: #128c7e;
+        }
 
+        /* Hero Section */
+        #hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://via.placeholder.com/1200x600/333/fff?text=Gym+Hero+Image') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        #hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        #hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 0;
+        }
+        section h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        /* About */
+        #about {
+            background-color: #111;
+        }
+
+        /* Services */
+        #services {
+            background-color: #000;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .service {
+            background-color: #222;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* Membership */
+        #membership {
+            background-color: #111;
+        }
+        .benefits-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .benefits-list li {
+            background-color: #222;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        /* Gallery */
+        #gallery {
+            background-color: #000;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .gallery-item {
+            background-color: #333;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            color: #ccc;
+        }
+
+        /* Contact */
+        #contact {
+            background-color: #111;
+        }
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .contact-item {
+            text-align: center;
+        }
+        #map {
+            margin-top: 30px;
+            text-align: center;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            #hero h1 {
+                font-size: 2rem;
+            }
+            #hero p {
+                font-size: 1.2rem;
+            }
+            section h2 {
+                font-size: 2rem;
+            }
+            .services-grid, .benefits-list, .gallery-grid, .contact-info {
+                grid-template-columns: 1fr;
+            }
+            .whatsapp-btn {
+                bottom: 10px;
+                right: 10px;
+                padding: 12px;
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/1234567890?text=Hi%2C%20I%27m%20interested%20in%20joining%20FitZone%20Gym." class="whatsapp-btn" target="_blank" aria-label="Contact via WhatsApp">
+        <span>💬</span>
+    </a>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <h1>FitZone Gym</h1>
+            <p>Transform Your Body, Elevate Your Life</p>
+            <a href="#contact" class="btn">Join Now</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About FitZone Gym</h2>
+            <p>FitZone Gym is your premier destination for fitness enthusiasts aged 18-40. We offer state-of-the-art equipment, expert trainers, and a motivating environment to help you achieve your goals. Whether you're building muscle, losing fat, or improving endurance, we're here to support you every step of the way.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service">
+                    <h3>Personal Training</h3>
+                    <p>One-on-one sessions tailored to your fitness needs.</p>
+                </div>
+                <div class="service">
+                    <h3>Weight Training</h3>
+                    <p>Access to free weights, machines, and strength-building programs.</p>
+                </div>
+                <div class="service">
+                    <h3>Cardio</h3>
+                    <p>High-intensity cardio equipment for endurance and heart health.</p>
+                </div>
+                <div class="service">
+                    <h3>Fat Loss</h3>
+                    <p>Customized plans to help you shed fat and tone up.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Benefits Section -->
+    <section id="membership">
+        <div class="container">
+            <h2>Membership Benefits</h2>
+            <ul class="benefits-list">
+                <li>24/7 Gym Access</li>
+                <li>Free Group Classes</li>
+                <li>Nutrition Guidance</li>
+                <li>Discounted Personal Training</li>
+                <li>State-of-the-Art Equipment</li>
+                <li>Community Events</li>
+            </ul>
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="#contact" class="btn">Enquire Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">Image Placeholder 1</div>
+                <div class="gallery-item">Image Placeholder 2</div>
+                <div class="gallery-item">Image Placeholder 3</div>
+                <div class="gallery-item">Image Placeholder 4</div>
+                <div class="gallery-item">Image Placeholder 5</div>
+                <div class="gallery-item">Image Placeholder 6</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>Phone</h3>
+                    <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                </div>
+                <div class="contact-item">
+                    <h3>WhatsApp</h3>
+                    <p><a href="https://wa.me/1234567890?text=Hi%2C%20I%27m%20interested%20in%20joining%20FitZone%20Gym." target="_blank">Chat with Us</a></p>
+                </div>
+                <div class="contact-item">
+                    <h3>Location</h3>
+                    <p>123 Fitness Street, City, State, ZIP</p>
+                </div>
+            </div>
+            <div id="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.835434509374!2d-122.419415484681!3d37.774929779759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064b5c5b5b5%3A0x4a501367f076adff!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1633020000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+</body>
+</html>  
